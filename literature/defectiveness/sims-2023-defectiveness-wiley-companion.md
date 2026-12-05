@@ -55,7 +55,7 @@ Against this backdrop, morphological defectiveness seems anomalous – a situati
 
 The entry is organized as follows. Section 2 considers definitional and methodological issues. Sections 3 and 4 survey some structural and non-structural causes of defectiveness, respectively. A key observation is that defective words often have structural properties that they share but that are not sufficient to distinguish them
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 from non-defective words. This strongly suggests that structural factors are a piece of the puzzle, but that adequate modelling often must include other types of factors as well. Section 5 discusses the nature of explanation for gaps more broadly.
 
@@ -77,7 +77,7 @@ Baerman and Corbett (2010, 2) define canonical defectiveness in terms of idiosyn
 
 In a system in which, say, verbs express three values for person (1st, 2nd, 3rd), two values for number (singular, plural), and three values of tense (past, present, future), verb paradigms are exhaustive (Spencer 2003) if they have 18 inflected forms corresponding to the 3 × 2 × 3 combinatorics of these values.3
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - (2) Unlimited applicability: A morphosyntactic or morphosemantic value has unlimited applicability when it applies to all lexical items belonging to some lexical category.4
 
@@ -94,7 +94,7 @@ Defining defectiveness in terms of its canonical properties allows other kinds o
 
 The lack of present perfective forms reflects the fact that perfective in Russian is semantically largely incompatible with an internal perspective on an event. The present perfective gaps are thus motivated on semantic grounds. Relevant here, however, is the fact that the combination of these values is systematically absent (this is underexhaustivity) and all verbs have the same ‘holes’ in their paradigm as procitat’. The gaps are thus not lexically restricted. Definingˇ canonical defectiveness as occurring in the context of exhaustivity and as being lexically idiosyncratic allows this and similar examples to be included under the umbrella of defectiveness by virtue of their ineffability, while also recognizing their non-canonical nature. Such examples are not particularly rare in language. Kastner and Zu (2017) present an analysis of gaps rooted in underexhaustivity in Hebrew and Latin. In many languages modals also express a smaller set of
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - Table 2 Underexhaustivity of Russian verb paradigms, illustrated with (pro)citat’ ‘read’.ˇ
 
@@ -116,7 +116,7 @@ Mendes and Nevins (2021) suggest that gaps in which there is no acceptable infle
 
 Somewhat similarly, Rezac (2010) shows that restrictions on French clitic combinations do not exhibit uniform behaviour. He argues that combinations of clitics that are missing for syntactic reasons – specifically, violations of the theta criterion, the binding theory, or the case filter – can be repaired. (Possible repairs include
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 syncretism and haplology.) In contrast, clitic combinations that are ill-formed because of problems with morphophonological realization are not repaired and result in ineffable clitic clusters. Differential behaviour of this sort offers a potential diagnostic for distinguishing between morphophonologically-rooted gaps and morphosyntactically-rooted ones.
 
@@ -137,7 +137,7 @@ For example, in French a semantic relation can be identified that relates the wo
 
 However, this relation when extended to the game go ‘go’ produces ineffability, with no derivational form for the meaning ‘go player’ being attested (Bonami and Strnadová 2019).8 Note that the relation is defined independently of any particular derivational morpheme; compare bridge ‘bridge’ – bridgeur ‘bridge player’ to boules
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 ‘boule’ – bouliste ‘boule player’. Abstracting away from particular morphemes to the relational structure establishes the expectation of a form meaning ‘go player’, against which the lack of such a form constitutes a derivational gap, albeit a rather non-canonical one, due to the limited applicability of the relation.
 
@@ -161,7 +161,7 @@ Turning to the examples in (7c), Stump (2019) argues that cases such as characte
 
 Some parts of a derivational system will form relations that are closer to the canonical model defined by unlimited applicability than do others. In many languages, action verbs routinely have corresponding action nominalizations
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 and agent nouns, for instance. If these relations are derivationally expressed, this relational structure may lead to a strong expectation of a form existing for each element of the relation, and when this expectation is not met, the gaps are both more readily identified and more canonical in nature. Like paradigm gaps, derivational gaps can thus be seen as canonical or non-canonical to the extent that the derivational relations involved have unlimited applicability, and to the extent that the gaps are lexically idiosyncratic. Paradigm gaps will tend to be more canonical than derivational gaps, reflecting the more regular relations that inflected forms instantiate, but both inflection and derivation are diverse in this respect and a relational approach allows paradigm gaps and derivational gaps to be assessed in comparable ways. A full sketching out of derivational paradigms according to the regularity of the relations that derived words enter into remains to be fully formalized but research on derivational gaps has the potential to contribute to understanding of derivational paradigm structure by offering a view of the extent to which the generative potential of derivational morphology goes unutilized.
 
@@ -180,7 +180,7 @@ Even setting aside the fact that speakers sometimes produce speech errors and ot
 
 Janda and Tyers (2021, 114) take a corpus-based approach to defining defectiveness in terms of non-attestation, as ‘any situation in which a word form… of a lexeme is rare or unattested’. Given the Zipfian distribution of word frequency and the fact that some inflected forms tend to be more frequently used than others, this results in all but the very most frequent lexemes of a language being identified as defective in one or more paradigm cells. Janda and Tyers embrace
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 this expansive position, but research going back decades shows that both children (Berko 1958; Bybee and Slobin 1982) and adults (Albright and Hayes 2003; Bybee and Slobin 1982) can and will routinely produce and accept nonce forms, although which form is produced or accepted may vary. When presented with gap-filling forms, however, speakers tend to reject all possibilities, choosing not to produce or accept any form at all. This judgement may be gradient (Albright 2003; Lukács et al. 2010; Sims 2006a, 2009), but it represents a qualitatively different pattern than that found with nonce words. This strongly suggests that a definition based (only) on non-attestation conflates distinct phenomena. The problem then becomes one of precision – it is difficult to distinguish items that are defective in the language from ‘false hits’, namely items that are merely unattested in some corpus.
 
@@ -192,7 +192,7 @@ Assuming that defectiveness is a property of individual speakers’ grammars, at
 
 Experimental methods are the most obvious path forward in this respect. There is a disconnect between the sources used to identify gaps – typically, examples are culled from dictionaries or grammars – and the goal of studying the individual.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 However, previous experimental work on gaps has included production and confidence ratings tasks (Albright 2003; Pertsova and Kuznetsova 2015; Sims 2006a, 2009), acceptability judgements (Löwenadler 2010a) and lexical decision tasks (Lukács et al. 2010; Taghipour and Monahan 2020; Vea and Johansson 2020). While these mostly examine participant responses in aggregate in order to identify structural predictors of gaps (Löwenadler’s study is an exception), most establish different patterns of responses for gaps as compared to non-defective words. For instance, in a masked priming visual lexical decision task with Norwegian adjectives, Vea and Johansson (2020) find priming for target common gender forms of adjectives (compared to a no-prime condition) when the primes are either non-defective or non-word indefinite singular neuter forms of the same adjective, but not when the primes are indefinite singular neuter forms that fill a paradigm gap. Differences of this sort may offer a starting point for protocols to investigate individual-level differences in speakers’ generalizations about defectiveness.
 
@@ -207,7 +207,7 @@ The following discussion is by necessity not comprehensive, but a central theme 
 
 Several examples of defectiveness have been identified in which the expected wordform would be phonotactically illicit, including Hungarian -ik verbs (Lukács et al. 2010; Rebrus and Törkenczy 2009; Törkenczy 2002), Norwegian imperatives (Rice 2003, 2005, 2007), Swedish neuter adjectives (Iverson 1981; Lofstedt 2010; Löwenadler 2010a, 2010b), Tagalog verbal -um- infixation (Orgun and
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - Table 3 Defective and non-defective adjectives in Swedish.
 
@@ -230,7 +230,7 @@ While analyses of the Swedish data agree that the gaps are rooted in these phono
 
 Defectiveness can be caused by indeterminacy of the grammar in at least two ways: the lexicalized absence of a grammatically required allomorph, or the indeterminate application of morphophonology. While there seems to be general agreement that these two types of gaps both exist, it is not always clear what kind of indeterminacy is involved in any particular example. More than other types of defectiveness, gaps related to grammar indeterminacy have been subject to different analyses.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - Table 4 Partial paradigm of the Romansh (Surmiran variety) modal dueir ‘should’. Present indicative Present subjunctive Imperfect indicative Conditional
 
@@ -253,7 +253,7 @@ Anderson (2010) argues that in the case of dueir, the phonologically required st
 
 Albright (2003) is a well-known analysis of Spanish verbal gaps based on indeterminate application of morphophonological rules. A few dozen verbs in Spanish exhibit paradigm gaps in all of the present subjunctive cells as well as the present indicative singular and 3pl forms. One such verb is abolir ‘abolish’; see Table 5. Forms of the non-defective verb dormir ‘sleep’ are given in Table 6 for comparison. Notice that the cells that are defective in abolir correspond to those that have a stem vowel alternation in dormir. (As in Surmiran, the alternation follows the distribution of stress.)
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - Table 5 Partial paradigm of the defective Spanish verb abolir ‘abolish’. Present indicative Present subjunctive Imperfect indicative Conditional
 
@@ -273,7 +273,7 @@ Albright conducts an experiment in which native Spanish speakers are asked in a 
 
 Boyé and Hofherr (2010) and Maiden and O’Neill (2010) offer alternative analyses of these same paradigm gaps in terms of the lack of a lexicalized stem allomorph, based in part on the claim that only some of the defective cells are subject to uncertainty regarding the stem form, yet defectiveness occurs in all cells that would be expected to have the same stem allomorph. Gaps thus seem to be parasitic on independently existing stem distributions. But whether or not we adopt Albright’s specific analysis of Spanish verbs, several cases in which indeterminate morphophonology is implicated as a cause of gaps have surfaced in the literature. Sims (2015, Chapter 5) makes a similar argument for Greek nouns in the genitive plural, for instance. Moreover, based on a study of French verbal inflection, Copot and Bonami (2020) show a relationship between the token frequency of an inflected form and the form’s predictability as measured information-theoretically by surprisal (higher surprisal = less predictability). They find that surprisal tends to be negatively correlated with frequency of use, meaning that for a given paradigm
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 cell, when a lexeme’s inflected form is less predictable, it also tends to be used less.17 This supports the idea that paradigm gaps can be gradient patterns deriving from a lack of form predictability.
 
@@ -287,7 +287,7 @@ Pertsova extends the idea of anti-allomorphy effects (what she calls lexical con
 
 At the same time, there are nouns with a zero genitive plural which simply shift stress onto the final syllable of the stem, as exemplified by certaˇ ‘characteristic’. The number of such words in fact far outnumbers the number of defective ones (Zaliznjak 1977). The example is complicated by the fact that the relevant nouns end in a consonant cluster. In Russian, nouns with stem-final consonant clusters may – or may not – surface with a ‘fleeting’ vowel breaking the cluster when there is no inflectional ending (e.g. nom sg kabargá ‘musk-deer’, gen pl kabaróg). The example may therefore be amendable to an alternative, or additional, analysis along the lines of Albright’s (2003) analysis of Spanish, having to do with this
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - Table 7 Inflectional paradigms of Russian nouns kocergáˇ ‘fire poker’ and mectáˇ ‘dream’, which are defective in the genitive plural (cf. non-defective certaˇ ‘characteristic’).
 
@@ -304,7 +304,7 @@ Moreover, other examples in which a pressure against allomorphy is argued to pla
 
 Ultimately, anti-allomorphy effects are both compelling and clearly not the full story. The Spanish pattern highlights that defectiveness does not arise deterministically where novel allomorphs would occur – in some cases non-alternation is simply tolerated. And returning to English derivation, a phonologically non-optimal form that preserves uniformity of stress placement is also sometimes tolerated here as well. The English suffix -able prefers stress on the immediately preceding syllable. Steriade (1999) suggests that démonstrate ➔ demónstrable, with stress shift, is licensed by the stress pattern of demónstrative. In contrast, éducable remains phonologically non-optimal – but crucially, not defective – because there is no stem
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 allomorph with stress on the second syllable (e.g. no edúcative). Anti-allomorphy effects thus again seem to define conditions that are relevant to the occurrence of defectiveness but are not sufficient to deterministically predict it.
 
@@ -332,7 +332,7 @@ Affirmative Negative Affirmative Negative
 - 2pl caˇ 3nuh˜ 31 caˇ 2nuh˜ 21 caˇ 4nuh˜ 41 – Source: Baerman (2011), based on Jamieson (1982).
 
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 motivated) neutralization of affirmative and negative in incompletive aspect.19 Notably, the verb is defective in exactly and only those negative cells that are expected to be syncretic with affirmative. The gaps cannot be attributed to a problem with the morphological or phonological structure of the word – after all, the expected forms exist in the affirmative. In the present context, the interesting thing about this example is that it occurs despite the prevalence of syncretism within and across languages (Baerman et al. 2005). It is unclear why syncretism occurs in so many cases but is avoided in Chiquihuitlán Mazatec and a few other examples documented by Baerman. Nonetheless, Baerman’s examples suggest that homophony avoidance can play a role in morphological defectiveness beyond taboo avoidance.
 
@@ -355,7 +355,7 @@ The example of English beware illustrates how defectiveness can arise from incom
 
 According to the Oxford English Dictionary (online version 2020, entry beware v. 1), the modern verb beware traces back to a Middle English adjective ware ‘cautious, on one’s guard’ that was frequently used in the collocation be ware! ‘be on guard!’ The collocation developed into a single word, perhaps helped along by semantic overlap with the verb ware ‘to guard, to take charge of’. Beware is found written without a space as early as the fourteenth century and is found taking direct objects by the fifteenth century (e.g. beware that dog). In the seventeenth century there are attestations of other verbal forms (bewares, bewared, bewaring), but these seem not to have caught on robustly and they petered out. The modern defectiveness of beware is thus a product of incomplete univerbation. In the shift from a copula + adjective collocation to a verb, beware never fully left behind its collocational properties in the way needed to develop a complete paradigm of verbal inflected forms.20
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 This example illustrates that defectiveness need not arise from any structural ill-formedness or semantic incongruity. None of the missing forms would be phonologically, morphologically or syntactically illicit, nor semantically incoherent. Nor can the paradigm gaps in beware be chalked up to grammar indeterminacy – in fact, it is notable that bewaring did not catch on, given the otherwise ubiquitous productivity of progressive -ing in English, which is found even in the most irregular verbs. Rather, it seems probable that the frequency of the be ware collocation is what mattered. Neologisms enter a language without any ‘usage baggage,’ leaving speakers free to project a full paradigm of inflected forms based on productive rules of the grammar. In contrast, the constructional strength of be + ware may have cued speakers to the non-use of other verbal forms. Beware is thus an example in which structural causes of gaps not only are not sufficient, but in fact are not evident. It requires us to conclude that gaps can be lexicalized and form part of speakers’ lexically-specific knowledge of the morphological behaviour of a lexeme.
 
@@ -372,7 +372,7 @@ m¯ıtéra tavérna kopéla ‘mother’ ‘tavern’ ‘girl’
 
 nom sg m¯ıtéra tavérna kopéla gen sg m¯ıtéras tavérnas kopélas acc sg m¯ıtéra tavérna kopéla nom pl m¯ıtéres tavérnes kopéles gen pl m¯ıtéron¯ tavernon̄́ – acc pl m¯ıtéres tavérnes kopéles
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - (10) a. To édose¯ t¯ıs Katerínas it.acc gave.3sg the.gen.sg Katerina.gen.sg ‘(S)he gave it to Katerína.’
 
@@ -392,7 +392,7 @@ Language contact is implicated as a cause of defectiveness in connection with mo
 
 The preceding discussion highlights that defectiveness is often linked to structural grammatical factors – areas of the grammar in which the expected output would be illicit, where the grammar is indeterminate, and so on. At the same time, these
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 structural factors tend to be inadequate to predict the occurrence of defectiveness in a deterministic way. Ultimately, a full explanation for defectiveness thus requires an answer to the question: why a gap and not some other outcome?
 
@@ -404,7 +404,7 @@ If we were able to establish that a repair or other resolution of indeterminate 
 
 Attention to mechanisms is important because mechanisms are more than simply a link in the causal chain. In fact, the tight connection between mechanistic and causal explanation means that the two types of explanation are interdependent and a change in reasoning about one has the potential to affect reasoning about
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - Table 10 Russian verbs that are non-defective (left) and defective (right) in the first-person singular non-past, redux.
 
@@ -420,7 +420,7 @@ Hetzron argues that stem alternation only in the 1sg (compare stem-final [ʃ] in
 
 Daland et al. (2007) and Sims (2015, Chapter 7) present a fundamentally mechanistic account of the Russian 1sg verb gaps. Stripped to its essence, their argument is that gaps exist in modern Russian because the mechanisms employed in language learning are sufficient to learn them.24 This does not mean that structural factors are irrelevant, however. They show that most verbs in Russian are too sparsely attested overall for the baseline version of a Bayesian learning model to correctly learn gaps in the 1sg form, but when the model is made sensitive to the morphophonological structure of verbs’ lexical neighbourhoods, its ability to pick out verbs with gaps in the 1sg improves substantially. Sims (2015) argues that this is a lexical gang effect on par with what is found for English past-tense verbs
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 such as cling/clung, dig/dug, fling/flung, sling/slung, spring/sprung and stink/stunk. The phonological structure of these verbs facilitates the maintenance and limited productivity of their irregular past-tense pattern (Albright and Hayes 2003; Bybee and Slobin 1982). Crucially, the causal role of the phonological structure has simply to do with the way it facilitates productive generalization of the past-tense [
 
@@ -434,7 +434,7 @@ This frames the question of why defectiveness occurs, rather than some repair or
 
 Ultimately, to the extent that the fundamental mystery surrounding gaps has to do with why speakers do not fill them, it is important to recognize that this formulation of the problem is rooted implicitly or explicitly in an understanding of gaps as the result of grammar failures. This is reflected in the ways in which the existence of gaps under certain structural conditions is often interpreted (without independent support) as evidence that the relevant structural conditions are inherently problematic. While this may sometimes be true, this is difficult to reconcile with observations that the same kinds of conditions (in the same
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 language, or in other languages) do not necessarily present problems, much less result in defectiveness. Broadening our understanding of the mechanisms involved in defectiveness promises to feed back into different, hopefully productive understanding of the causal relation between the grammar and defectiveness. To the extent that the answer to the question of why speakers do not fill gaps lies outside of the formal grammar, we risk making mistakes in our reasoning about even the structural causes of defectiveness. This is where mechanistic explanation has the possibility to play an important role.
 
@@ -446,7 +446,7 @@ For those scholars who accept that neither direct negative evidence of ungrammat
 
 Not all linguists accept that implicit evidence for gaps is unavailable to learners (Johansson 1999; Orgun and Sprouse 1999; Sims 2015). If learners are able to infer the absence of an expected wordform or lexeme, at least in some conditions, then paradigm gaps present no inherent challenge to theories of learnability. There are significant questions, of course, about what the conditions for learnability are. But as Sims (2015, 217–220) argues, to the extent that the full set of known examples of defectiveness is hard to reconcile with a strong claim that gaps can occur only in the context of structural properties that are sufficient to render them learnable, an approach that allows implicit evidence seems necessary. Moreover, implicit or explicit claims that gaps must fall out epiphenomenally from the grammar are too strong.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 The question of how defectiveness is learned is thus tied up with broader debates about the role and availability of negative evidence in language learning. Some of the differences of opinion may reflect inclarity about what is meant by ‘negative evidence’. Nonetheless, one interesting aspect of the learning question has been how it has influenced claims about causality. In other contexts in which learners successfully acquire knowledge of the ungrammaticality of some construction, linguists have often appealed to universal grammar (UG) to provide innate knowledge. Yet when it comes to defectiveness, it is implausible that knowledge of paradigm gaps or derivational gaps is encoded in UG. Some linguists have in this situation looked to grammar conflicts or other ‘inadequacies’ to motivate gaps and obviate the need for learning from negative evidence. This is another way in which claims about mechanisms shape claims about the causal relationship between grammatical structure and defectiveness.
 
@@ -456,7 +456,7 @@ As something of a postscript, this section briefly considers ways in which gaps 
 
 Consistent with the observation that gaps are not an empirically unified phenomenon, different analyses have been proposed for different kinds of gaps. The earliest formal analysis comes from Halle (1973), who in the context of the Russian 1sg verbal gaps proposes a lexically specific feature as part of defective verbs’ representations, [-lexical insertion], that keeps a generated form from being inserted into syntax. Albright (2009) criticizes this formal mechanism on the grounds that in principle, any word could be specified as having the [-lexical insertion] feature, missing the generalization that many examples of gaps, including the Russian ones, occur in morphophonologically-defined environments. Blocking of this sort is thus too powerful. Sims (2015, 246) points out that lexicalized gaps may share morphophonological properties for historical reasons. Halle’s approach, or some modern equivalent thereof, may thus be adequate at least for lexicalized gaps if there is mechanistic explanation for their morphophonological distribution.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 Stump (2010) proposes to account for lexicalized paradigm gaps in Sanskrit in terms of morphosyntactic feature licensing. Postulating two levels of morphosyntactic features, one having to do with syntactic contrasts (the content paradigm) and the other with morphophonological contrasts (the form paradigm), with cells in the two paradigms linked by statements of the grammar, Stump posits that gaps can be accounted for as non-licensed paradigm cells at either level. In other words, this approach evades the problem caused by default realizations by treating defectiveness as a property of the paradigm cell being realized rather than the exponents realizing it. This sort of approach could also be applied more generally to morphosyntactically rooted gaps of the type already observed in Section 2.1 above.
 
@@ -470,7 +470,7 @@ Among these mechanisms, the strongest predictions are made by CONTROL. Since CON
 
 Defectiveness is not a monolithic phenomenon. Derivational and inflectional forms may ‘go missing’ for reasons having to do with semantics, morphosyntactic feature
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 structure, morphophonological structure (lack of a lexicalized allomorph, indeterminate morphological rule application, anti-allomorphy effects, anti-homophony effects, etc.), and phonotactic structure – in short, seemingly any aspect of the grammar that the morphology touches. Gaps may also have no synchronic structural cause at all and be partly or fully lexicalized, or have causes from outside of the formal grammar, resulting for example from processes of lexicalization, inflectional loss, or integration of borrowings. Many, probably even most or all, examples reflect a mixture of causes.
 
@@ -487,7 +487,7 @@ SEE ALSO: Blocking Effects; Inflection Class Systems; Pluralia tantum and singul
 - 1. These strategies may be ad hoc but they can also become conventionalized. Paradigm gaps are thus one factor driving the development over time of suppletion and other paradigm splits in morphological systems (Plank and Vincent 2019), although certainly not the only one.
 
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - 2. Corbett (2012) identifies four properties of canonical morphosyntactic features: exclusiveness (a value belongs to only one feature), exhaustiveness (every value of the feature applies to all lexical items), closed classness (the values of a feature are a finite and closed set), and compositionality (the meaning of a word is fully predictable from its lexical semantics and its feature values). Corbett’s exhaustiveness is my unlimited applicability.
 - 3. These need not be 18 distinct inflected forms, however, since syncretism is possible. Syncretism is not an example of underexhaustivity as defined here.
@@ -503,7 +503,7 @@ SEE ALSO: Blocking Effects; Inflection Class Systems; Pluralia tantum and singul
 - 13. Aristar identifies two other possible outcomes to such scenarios cross-linguistically as well: semantic reinterpretation of the lexeme-case combination and the use of a ‘bridge’ morpheme that signals the incongruence of the combination. (He focuses on the last of these.) Thus, even in cases of semantic incompatibility or incongruence, defectiveness is not an inevitability.
 
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 - 14. There is also a paradigm gap in the imperative (Anderson 2010, 21), but the imperative function is incongruent with the meaning of dueir, so this paradigm gap has a semantic basis.
 - 15. This distribution of stem alternants, the so-called ‘N-pattern’ (Maiden 2005), is found across the Romance family and associated with defectiveness in several. See Boyé and Hofherr (2010) and Boyé (2019) for analyses of French verbal defectiveness in terms of stem distributions, Maiden and O’Neill (2010) for Portuguese, and O’Neill (2018) for why there is not defectiveness in Catalan verbs of the kind found elsewhere in Romance.
@@ -523,7 +523,7 @@ SEE ALSO: Blocking Effects; Inflection Class Systems; Pluralia tantum and singul
 - 25. Alternative accounts of the Russian 1sg gaps include Baronian (2005), Baronian and Kulinich (2012), Gorman and Yang (2019) and Pertsova (2016). Since the focus here
 
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 is on the relationship between mechanistic explanation and grammatical structure in general, these accounts are not reviewed. But see Sims (2017), which reviews different theoretical accounts and identifies areas in which they have the potential to be teased apart by different predictions.
 
@@ -560,7 +560,7 @@ In Irregularity in Morphology (and Beyond), edited by Thomas Stolz, Hitomi Otsuk
 
 Berko, Jean. 1958. ‘The Child’s Learning of English Morphology’. Word, 14: 150–177. Besnier, Niko. 2000. Tuvaluan: A Polynesian Language of the Central Pacific. London: Routledge.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 Bonami, Olivier, and Jana Strnadová. 2019. ‘Paradigm Structure and Predictability in Derivational Morphology’. Morphology, 29 (2): 167–197.
 
@@ -596,7 +596,7 @@ Harley, Heidi. 2008. ‘When Is a Syncretism More than a Syncretism? Impoverishm
 
 Haspelmath, Martin, and Andrea D. Sims. 2010. Understanding Morphology, 2nd ed. London: Routledge. Hetzron, Robert. 1975. ‘Where the Grammar Fails’. Language, 51: 859–872.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 Holton, David, Peter A. Mackridge and Irene Philippaki-Warburton. 1997. Greek: A Compre-
 
@@ -636,7 +636,7 @@ Mithun, Marianne. 2010. ‘The Search for Regularity in Irregularity: Defectiven
 
 Nevins, Andrew, Gean Damulakis and Maria Luisa Freitas. 2014. ‘Phonological Regularities among Defective Verbs’. Cadernos de Estudos Lingüísticos, 56 (1): 11–21. O’Donnell, Timothy J. 2015. Productivity and Reuse in Language. Cambridge, MA: MIT Press.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 O’Neill, Paul. 2018. ‘Near-Synonymy in Morphological Structures: Why Catalans Can Abolish Constitutions but Portuguese and Spanish Speakers Can’t’. Languages in Contrast, 18
 
@@ -674,7 +674,7 @@ Sims, Andrea D. 2015. Inflectional Defectiveness. Cambridge: Cambridge Universit
 
 trated with Russian’. Journal of Slavic Linguistics, 25: 489–524.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
 Spencer, Andrew. 2003. ‘Periphrastic Paradigms in Bulgarian’. In Syntactic Structures and Morphological Information, edited by Uwe Junghanns and Luka Szucsich, 249–282. New York: De Gruyter.
 
@@ -704,5 +704,5 @@ Wolf, Matthew, and John J. McCarthy. 2009. ‘Less than Zero: Correspondence and
 
 Zaliznjak, A.A., ed. 1977. Grammaticeskij Slovar’ Russkogo Jazyka: Slovoizmenenieˇ . Moscow: Russkij jazyk.
 
-10.1002/9781119693604.morphcom022, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/9781119693604.morphcom022 by University Of Toronto, Wiley Online Library on [03/07/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+10.1002/9781119693604.morphcom022, See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
 
